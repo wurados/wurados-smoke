@@ -7,8 +7,8 @@ android {
         applicationId = "os.wurad.smoke"
         minSdk = 29
         targetSdk = 35
-        versionCode = providers.gradleProperty("smokeCode").orNull?.toInt() ?: 1
-        versionName = providers.gradleProperty("smokeVersion").orNull ?: "1.0.0"
+        versionCode = providers.gradleProperty("smokeCode").orNull?.toInt() ?: 2
+        versionName = providers.gradleProperty("smokeVersion").orNull ?: "1.1.0"
     }
     signingConfigs {
         if (storePath != null) create("distribution") {
